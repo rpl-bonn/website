@@ -3,12 +3,11 @@ title: Contact
 slug: /contact
 ---
 
-JProf. Dr. Hermann Blum
+Prof. Dr. Hermann Blum
 
 blumh@uni-bonn.de
 
-Room 0.043
+Room 3.014
 
-postal address:<br>
-Friedrich-Hirzebruch-Allee 5<br>
-53115 Bonn
+Am Probsthof 49<br>
+53121 Bonn
